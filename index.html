@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nâr-ı Aşk | Modern & Sanatsal El Yapımı Mumlar</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --brand-gold: #c5a059;
+            --brand-dark: #1a1a1a;
+            --brand-cream: #f9f7f2;
+        }
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--brand-cream);
+            color: var(--brand-dark);
+        }
+        h1, h2, h3, .serif {
+            font-family: 'Cormorant Garamond', serif;
+        }
+        .hero-gradient {
+            background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1603006905003-be475563bc59?q=80&w=2000&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+        }
+        .nav-link {
+            position: relative;
+            transition: color 0.3s ease;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 1px;
+            bottom: -2px;
+            left: 0;
+            background-color: var(--brand-gold);
+            transition: width 0.3s ease;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+        .product-card img {
+            transition: transform 0.5s ease;
+        }
+        .product-card:hover img {
+            transform: scale(1.05);
+        }
+        .fade-in {
+            animation: fadeIn 1.5s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navigasyon -->
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold tracking-widest serif uppercase">Nâr-ı Aşk</a>
+            <div class="hidden md:flex space-x-8 text-sm font-medium tracking-wide">
+                <a href="#koleksiyon" class="nav-link">Koleksiyon</a>
+                <a href="#hikayemiz" class="nav-link">Hikayemiz</a>
+                <a href="#iletisim" class="nav-link">İletişim</a>
+                <a href="https://www.shopier.com/nariask" target="_blank" class="text-amber-600 font-semibold">Mağaza (Shopier)</a>
+            </div>
+            <div class="md:hidden">
+                <button id="menu-btn" class="p-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Bölümü -->
+    <section class="h-screen flex items-center justify-center hero-gradient relative">
+        <div class="text-center text-white px-4 fade-in">
+            <span class="uppercase tracking-[0.3em] text-sm mb-4 block">El Yapımı Sanatsal Mumlar</span>
+            <h1 class="text-5xl md:text-8xl font-bold mb-6">Aşkın Ateşiyle Şekillendi</h1>
+            <p class="text-lg md:text-xl mb-10 max-w-2xl mx-auto font-light leading-relaxed">
+                Ruhunuzu dinlendiren kokular ve evinizin estetiğini tamamlayan sanatsal tasarımlar.
+            </p>
+            <a href="#koleksiyon" class="inline-block border border-white px-8 py-3 hover:bg-white hover:text-black transition duration-300 tracking-widest uppercase text-xs">
+                Koleksiyonu Keşfet
+            </a>
+        </div>
+    </section>
+
+    <!-- Koleksiyon -->
+    <section id="koleksiyon" class="py-24 px-6 max-w-7xl mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl serif mb-4">Seçkin Koleksiyonlar</h2>
+            <div class="w-16 h-px bg-amber-600 mx-auto"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+            <!-- Ürün 1 -->
+            <div class="product-card group">
+                <div class="overflow-hidden bg-gray-100 aspect-[4/5] mb-6 relative">
+                    <img src="https://images.unsplash.com/photo-1596433809252-260c2745dfdd?q=80&w=800&auto=format&fit=crop" alt="Ametist Mum" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                        <a href="https://www.shopier.com/nariask" target="_blank" class="bg-white text-black px-6 py-2 text-sm uppercase tracking-tighter">İncele</a>
+                    </div>
+                </div>
+                <h3 class="text-xl serif mb-2">Ametist Işıltısı</h3>
+                <p class="text-gray-500 text-sm mb-4 italic">Lavanta ve Yasemin Notaları</p>
+                <p class="font-medium text-amber-700">₺450,00</p>
+            </div>
+
+            <!-- Ürün 2 -->
+            <div class="product-card group">
+                <div class="overflow-hidden bg-gray-100 aspect-[4/5] mb-6 relative">
+                    <img src="https://images.unsplash.com/photo-1602872029708-84d970d3382b?q=80&w=800&auto=format&fit=crop" alt="Toprak Mum" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                        <a href="https://www.shopier.com/nariask" target="_blank" class="bg-white text-black px-6 py-2 text-sm uppercase tracking-tighter">İncele</a>
+                    </div>
+                </div>
+                <h3 class="text-xl serif mb-2">Toprak Ana</h3>
+                <p class="text-gray-500 text-sm mb-4 italic">Sandal Ağacı ve Bergamot</p>
+                <p class="font-medium text-amber-700">₺420,00</p>
+            </div>
+
+            <!-- Ürün 3 -->
+            <div class="product-card group">
+                <div class="overflow-hidden bg-gray-100 aspect-[4/5] mb-6 relative">
+                    <img src="https://images.unsplash.com/photo-1572726710708-20bb9741d447?q=80&w=800&auto=format&fit=crop" alt="Okyanus Mum" class="w-full h-full object-cover">
+                    <div class="absolute inset-0 bg-black/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                        <a href="https://www.shopier.com/nariask" target="_blank" class="bg-white text-black px-6 py-2 text-sm uppercase tracking-tighter">İncele</a>
+                    </div>
+                </div>
+                <h3 class="text-xl serif mb-2">Mavi Huzur</h3>
+                <p class="text-gray-500 text-sm mb-4 italic">Okyanus Esintisi ve Adaçayı</p>
+                <p class="font-medium text-amber-700">₺480,00</p>
+            </div>
+        </div>
+
+        <div class="mt-20 text-center">
+            <a href="https://www.shopier.com/nariask" target="_blank" class="bg-black text-white px-12 py-4 rounded-full text-sm font-semibold tracking-widest hover:bg-gray-800 transition shadow-xl inline-flex items-center gap-2">
+                TÜM ÜRÜNLERİ SHOPIER'DA GÖR
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                </svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- Hikayemiz -->
+    <section id="hikayemiz" class="py-24 bg-white border-y border-gray-100">
+        <div class="max-w-5xl mx-auto px-6 grid md:grid-cols-2 gap-16 items-center">
+            <div class="relative">
+                <div class="absolute -top-4 -left-4 w-full h-full border border-amber-200"></div>
+                <img src="https://images.unsplash.com/photo-1605651202774-7d573fd3f12d?q=80&w=800&auto=format&fit=crop" alt="Mum Atölyesi" class="relative z-10 w-full grayscale hover:grayscale-0 transition duration-700">
+            </div>
+            <div class="space-y-6">
+                <span class="text-amber-600 font-medium tracking-widest text-sm uppercase">Felsefemiz</span>
+                <h2 class="text-4xl serif">Nâr-ı Aşk: Ateşin En Zarif Hali</h2>
+                <p class="text-gray-600 leading-relaxed font-light">
+                    Soya mumu ve doğal esanslar kullanarak, her birini tek tek elimizle döküyoruz. Nâr-ı Aşk, sadece bir mum markası değil; evinizde yarattığınız atmosferin sessiz bir eşlikçisidir.
+                </p>
+                <p class="text-gray-600 leading-relaxed font-light">
+                    Sürdürülebilir, doğaya saygılı ve estetik kaygısı yüksek tasarımlarımızla hikayemize ortak olun.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="iletisim" class="bg-[#1a1a1a] text-white py-16 px-6">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-12 border-b border-gray-800 pb-12">
+            <div>
+                <h3 class="text-2xl serif mb-6 tracking-widest uppercase">Nâr-ı Aşk</h3>
+                <p class="text-gray-400 font-light text-sm leading-relaxed">
+                    Aşk ile yanan, huzurla yayılan kokuların adresi. Her bir mum bir sanat eseridir.
+                </p>
+            </div>
+            <div>
+                <h4 class="text-sm uppercase tracking-widest mb-6 font-semibold">Bağlantılar</h4>
+                <ul class="text-gray-400 text-sm space-y-3 font-light">
+                    <li><a href="#koleksiyon" class="hover:text-white transition">Ürünler</a></li>
+                    <li><a href="#hikayemiz" class="hover:text-white transition">Hakkımızda</a></li>
+                    <li><a href="https://www.shopier.com/nariask" target="_blank" class="hover:text-white transition">Shopier Mağaza</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-sm uppercase tracking-widest mb-6 font-semibold">Bizi Takip Edin</h4>
+                <div class="flex space-x-4 mb-6">
+                    <a href="#" class="w-10 h-10 border border-gray-700 rounded-full flex items-center justify-center hover:bg-white hover:text-black transition">IG</a>
+                    <a href="#" class="w-10 h-10 border border-gray-700 rounded-full flex items-center justify-center hover:bg-white hover:text-black transition">FB</a>
+                </div>
+                <p class="text-gray-400 text-sm">iletisim@nariask.com</p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto pt-8 flex flex-col md:flex-row justify-between items-center text-xs text-gray-500 tracking-wider">
+            <p>&copy; 2024 Nâr-ı Aşk. Tüm Hakları Saklıdır.</p>
+            <p class="mt-4 md:mt-0 italic">Handcrafted with love.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Basit bir yumuşak kaydırma
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Mobil menü butonu (gerekirse ek işlevsellik eklenebilir)
+        const menuBtn = document.getElementById('menu-btn');
+        menuBtn.onclick = () => {
+            alert("Menü yakında aktif edilecek. Lütfen Shopier üzerinden iletişime geçin.");
+        };
+    </script>
+
+</body>
+</html>
